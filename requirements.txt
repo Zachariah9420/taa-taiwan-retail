@@ -1,0 +1,26 @@
+# Core
+pandas>=2.0
+numpy>=1.24
+python-dotenv>=1.0
+
+# Data sources
+yfinance>=0.2.40
+FinMind>=1.7.0
+fredapi>=0.5.1
+requests>=2.31
+
+# ML (Phase 4 — Path B)
+lightgbm>=4.0
+scikit-learn>=1.3
+shap>=0.43
+
+# Optimization (Phase 4 — MVO)
+cvxpy>=1.4
+
+# Stats
+scipy>=1.11
+statsmodels>=0.14
+
+# Plotting (optional, for diagnostic charts)
+matplotlib>=3.7
+seaborn>=0.12
